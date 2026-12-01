@@ -1,61 +1,74 @@
-# Hi 👋, I'm Mahadev Swamy
+<div align="center">
 
-### Java Developer | Full Stack Enthusiast
+# Hi, I'm Mahadev Swamy 👋
 
-💻 Passionate about building web applications and continuously learning new technologies.
+### Java Full Stack Developer | Software Developer
 
-🌱 Currently Learning:
-- Java
-- JDBC
-- Collections Framework
-- HTML
-- CSS
-- JavaScript
-- React
-- SQL
+I build backend-focused web applications using Java and Spring Boot, with React on the frontend.  
+Currently strengthening my problem-solving skills and developing practical full-stack projects.
 
-🎯 Goal:
-Become a skilled Full Stack Java Developer and build real-world applications.
+[![GitHub](https://img.shields.io/badge/GitHub-Mahadevswamy06-181717?style=flat&logo=github)](https://github.com/Mahadevswamy06)
+
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+## About Me
 
-### Languages & Technologies
+- 🎓 B.E. in Computer Science and Engineering
+- 💻 Interested in Java Development and Full Stack Software Engineering
+- 🧩 Practising Data Structures and Algorithms using Java
+- 🌱 Learning and improving my skills in Spring Boot, REST APIs and React
+- 🛠️ Completed Java Full Stack training at KodNest Technologies
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+## Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Programming | Java, JavaScript, SQL |
+| Backend | Core Java, OOP, Collections, Exception Handling, Spring Boot, Spring Data JPA, REST APIs |
+| Frontend | HTML5, CSS3, React |
+| Database | MySQL |
+| Tools | Git, GitHub, Maven, Eclipse, Spring Tool Suite, VS Code |
+
+## Featured Project
+
+### Sales Savvy — E-Commerce Web Application
+
+A full-stack e-commerce application built with React, Spring Boot and MySQL.
+
+- Product browsing and category-based navigation
+- Customer registration, login and role-based access for customers and administrators
+- Shopping cart and order management
+- Razorpay payment integration
+- REST API-based communication between frontend and backend
+
+**Repositories:**
+- [Frontend — React](https://github.com/Mahadevswamy06/SalesSavvy-Frontend)
+- [Backend — Spring Boot](https://github.com/Mahadevswamy06/SalesSavvy-Backend)
+
+## Currently Improving
+
+- Data Structures and Algorithms with Java
+- Advanced Java and Spring Boot
+- Hibernate and Spring Data JPA
+- React and JavaScript
+- Writing clean, maintainable and secure application code
+
+## GitHub Statistics
+
+<div align="center">
+
+![Mahadev's GitHub stats](https://github-readme-stats.vercel.app/api?username=Mahadevswamy06&show_icons=true&hide_border=true)
+
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Mahadevswamy06&layout=compact&hide_border=true)
+
+</div>
 
 ---
 
-## 📚 Currently Learning
+<div align="center">
 
-- Advanced Java
-- Spring Boot
-- Hibernate
-- React
-- REST APIs
+*Thanks for visiting my profile!*
 
----
-
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mahadevswamy06&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Mahadevswamy06&layout=compact&theme=tokyonight)
-
----
-
-## 🚀 Featured Projects
-
-- Smart Farming Dashboard
-- Java Collection Framework Programs
-- Frontend Web Development Projects
-
----
-
-⭐ Thanks for visiting my profile!
+</div>
